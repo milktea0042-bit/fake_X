@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Y</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="app" class="theme-light">
+        <!-- Left Column (Nav) -->
+        <header class="sidebar-left">
+            <div class="logo-area">
+                <div class="logo-box btn-dummy">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="logo-img">
+                        <path d="M12 13.5L5.5 4h2.5L12 10.5 16 4h2.5L12 13.5V22h-2v-8.5z" />
+                    </svg>
+                </div>
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="nav-item active">
+                    <span class="icon"><svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 1.696L.622 8.807l1.06 1.696L3 9.679V19.5C3 20.881 4.119 22 5.5 22h13c1.381 0 2.5-1.119 2.5-2.5V9.679l1.318.824 1.06-1.696L12 1.696zM12 16.5c-1.933 0-3.5-1.567-3.5-3.5s1.567-3.5 3.5-3.5 3.5 1.567 3.5 3.5-1.567 3.5-3.5 3.5z" />
+                        </svg></span>
+                    <span class="label">ホーム</span>
+                </a>
+                <a href="#" class="nav-item btn-dummy">
+                    <span class="icon"><svg viewBox="0 0 24 24">
+                            <path
+                                d="M10.25 3.75c-3.59 0-6.5 2.91-6.5 6.5s2.91 6.5 6.5 6.5c1.795 0 3.419-.726 4.596-1.904 1.178-1.177 1.904-2.801 1.904-4.596 0-3.59-2.91-6.5-6.5-6.5zm-8.5 6.5c0-4.694 3.806-8.5 8.5-8.5s8.5 3.806 8.5 8.5c0 1.986-.682 3.815-1.824 5.262l4.781 4.781-1.414 1.414-4.781-4.781c-1.447 1.142-3.276 1.824-5.262 1.824-4.694 0-8.5-3.806-8.5-8.5z" />
+                        </svg></span>
+                    <span class="label">話題を検索</span>
+                </a>
+                <a href="#" class="nav-item btn-dummy">
+                    <span class="icon"><svg viewBox="0 0 24 24">
+                            <path
+                                d="M21.697 16.468c-.02-.016-2.14-1.64-2.103-6.03.02-2.532-.812-4.782-2.347-6.335C15.872 2.71 14.01 1.94 12.005 1.93h-.013c-2.004.01-3.866.78-5.242 2.173-1.534 1.553-2.368 3.802-2.346 6.334.037 4.33-2.02 5.967-2.102 6.03-.26.193-.366.53-.265.838.102.308.39.515.712.515h4.92c.102 2.31 1.997 4.16 4.33 4.16s4.226-1.85 4.327-4.16h4.922c.322 0 .61-.206.71-.514.103-.307-.003-.645-.263-.838zM12 20.478c-1.505 0-2.73-1.177-2.828-2.678h5.656c-.1 1.502-1.323 2.678-2.828 2.678zM4.334 16.002c.849-.99 1.91-2.966 1.883-5.597-.016-1.928.6-3.62 1.75-4.76 1.126-1.115 2.62-1.71 4.032-1.728 1.412.018 2.906.613 4.032 1.728 1.15 1.14 1.766 2.832 1.75 4.76-.027 2.63 1.034 4.607 1.883 5.597H4.334z" />
+                        </svg></span>
+                    <span class="label">通知</span>
+                </a>
+                <a href="#" class="nav-item btn-dummy">
+                    <span class="icon"><svg viewBox="0 0 24 24">
+                            <path
+                                d="M1.998 5.5c0-1.38 1.119-2.5 2.5-2.5h15c1.381 0 2.5 1.12 2.5 2.5v13c0 1.38-1.119 2.5-2.5 2.5h-15c-1.381 0-2.5-1.12-2.5-2.5v-13zm2.5-.5c-.276 0-.5.22-.5.5v.08l7.56 5.29L19.5 5.58V5.5c0-.28-.224-.5-.5-.5h-15zm15 2.58l-7.56 5.29-7.56-5.29V18.5c0 .28.224.5.5.5h15c.276 0 .5-.22.5-.5V7.58z" />
+                        </svg></span>
+                    <span class="label">メッセージ</span>
+                </a>
+                <a href="#" class="nav-item btn-dummy">
+                    <span class="icon"><svg viewBox="0 0 24 24">
+                            <path
+                                d="M3 4.5C3 3.12 4.12 2 5.5 2h13C19.88 2 21 3.12 21 4.5v15c0 1.38-1.12 2.5-2.5 2.5h-13C4.12 22 3 20.88 3 19.5v-15zM5.5 4c-.28 0-.5.22-.5.5v15c0 .28.22.5.5.5h13c.28 0 .5-.22.5-.5v-15c0-.28-.22-.5-.5-.5h-13zM16 10H8V8h8v2zm-8 2h8v2H8v-2z" />
+                        </svg></span>
+                    <span class="label">リスト</span>
+                </a>
+                <a href="#" class="nav-item" id="btn-bookmarks-pc">
+                    <span class="icon"><svg viewBox="0 0 24 24">
+                            <path
+                                d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5zM6.5 4c-.276 0-.5.22-.5.5v14.56l6-4.29 6 4.29V4.5c0-.28-.224-.5-.5-.5h-11z" />
+                        </svg></span>
+                    <span class="label">ブックマーク</span>
+                </a>
+                <a href="#" class="nav-item btn-dummy">
+                    <span class="icon"><svg viewBox="0 0 24 24">
+                            <path
+                                d="M7.5 3c-2.485 0-4.5 2.015-4.5 4.5s2.015 4.5 4.5 4.5 4.5-2.015 4.5-4.5S9.985 3 7.5 3zM5 7.5a2.5 2.5 0 1 1 5 0 2.5 2.5 0 0 1-5 0zm14 6c-2.485 0-4.5 2.015-4.5 4.5s2.015 4.5 4.5 4.5 4.5-2.015 4.5-4.5S21.485 13.5 19 13.5zM16.5 18a2.5 2.5 0 1 1 5 0 2.5 2.5 0 0 1-5 0zM7.5 14c-4.418 0-8 2.582-8 7v1h2v-1c0-3.522 3.238-5 6-5 2.762 0 6 1.478 6 5v1h2v-1c0-4.418-3.582-7-8-7z" />
+                        </svg></span>
+                    <span class="label">コミュニティ</span>
+                </a>
+                <a href="#" class="nav-item btn-dummy">
+                    <span class="icon"><svg viewBox="0 0 24 24">
+                            <path d="M12 13.5L5.5 4h2.5L12 10.5 16 4h2.5L12 13.5V22h-2v-8.5z" />
+                        </svg></span>
+                    <span class="label">プレミアム</span>
+                </a>
+                <a href="#" class="nav-item btn-dummy">
+                    <span class="icon"><svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 12c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm0 2c2.67 0 8 1.34 8 4v2H4v-2c0-2.66 5.33-4 8-4z" />
+                        </svg></span>
+                    <span class="label">プロフィール</span>
+                </a>
+                <a href="#" class="nav-item btn-dummy">
+                    <span class="icon"><svg viewBox="0 0 24 24">
+                            <path
+                                d="M3 12c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm9 2c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm7 0c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z" />
+                        </svg></span>
+                    <span class="label">もっと見る</span>
+                </a>
+            </nav>
+            <button class="post-btn-large btn-dummy">ポストする</button>
+
+            <div class="user-menu btn-dummy">
+                <div class="user-avatar-mini" style="background-color: #777;"></div>
+                <div class="user-info-mini">
+                    <div class="name">自分</div>
+                    <div class="id">@me</div>
+                </div>
+                <div class="menu-dots"><svg viewBox="0 0 24 24" style="width:16px; height:16px;">
+                        <path
+                            d="M3 12c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm9 2c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm7 0c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z" />
+                    </svg></div>
+            </div>
+        </header>
+
+        <!-- Middle Column (Timeline) -->
+        <main class="timeline">
+            <div class="timeline-header">
+                <h2>おすすめ</h2>
+                <div class="header-tabs">
+                    <div class="tab active">おすすめ</div>
+                    <div class="tab btn-dummy">フォロー中</div>
+                </div>
+                <!-- Theme Toggle -->
+                <div class="theme-toggle-btn" id="theme-toggle" title="表示切り替え">
+                    <svg viewBox="0 0 24 24">
+                        <path
+                            d="M12 2.25l2.25 5.25L19.5 9.75l-4.125 3.75 1.5 5.625L12 16.5l-4.875 2.625 1.5-5.625L4.5 9.75l5.25-2.25L12 2.25z"
+                            stroke-width="2" stroke="currentColor" fill="none" />
+                    </svg>
+                </div>
+            </div>
+
+            <div class="composer-area">
+                <div class="composer-avatar">
+                    <div class="user-avatar-mini" style="background-color: #777;"></div>
+                </div>
+                <div class="composer-input">
+                    <textarea placeholder="いまどうしてる？" rows="2" class="btn-dummy"></textarea>
+                    <div class="composer-tools">
+                        <span class="tool-icon btn-dummy"><svg viewBox="0 0 24 24">
+                                <path
+                                    d="M3 5.5C3 4.119 4.119 3 5.5 3h13C19.881 3 21 4.119 21 5.5v13c0 1.381-1.119 2.5-2.5 2.5h-13C4.119 21 3 19.881 3 18.5v-13zM5.5 5c-.276 0-.5.224-.5.5v9.086l3-3 3 3 5-5 3 3V5.5c0-.276-.224-.5-.5-.5h-13zM19 15.414l-3-3-5 5-3-3-3 3V18.5c0 .276.224.5.5.5h13c.276 0 .5-.224.5-.5v-3.086zM9.75 7C8.784 7 8 7.784 8 8.75s.784 1.75 1.75 1.75 1.75-.784 1.75-1.75S10.716 7 9.75 7z" />
+                            </svg></span>
+                        <span class="tool-icon btn-dummy"><svg viewBox="0 0 24 24">
+                                <path
+                                    d="M3 5.5C3 4.119 4.119 3 5.5 3h13C19.881 3 21 4.119 21 5.5v13c0 1.381-1.119 2.5-2.5 2.5h-13C4.119 21 3 19.881 3 18.5v-13zM5.5 5c-.276 0-.5.224-.5.5v13c0 .276.224.5.5.5h13c.276 0 .5-.224.5-.5v-13c0-.276-.224-.5-.5-.5h-13zM19 10h-2V7h-2v3h-2v2h2v3h2v-3h2v-2zM8 10h4v2H8V10z" />
+                            </svg></span>
+                        <span class="tool-icon btn-dummy"><svg viewBox="0 0 24 24">
+                                <path d="M6 4h2v16H6V4zm6 0h2v16h-2V4zm6 0h2v16h-2V4z" />
+                            </svg></span> <!-- Simplified Poll -->
+                        <span class="tool-icon btn-dummy"><svg viewBox="0 0 24 24">
+                                <path
+                                    d="M8 9.5c0-.828.672-1.5 1.5-1.5s1.5.672 1.5 1.5-.672 1.5-1.5 1.5-1.5-.672-1.5-1.5zm6.5 1.5c.828 0 1.5-.672 1.5-1.5s-.672-1.5-1.5-1.5-1.5.672-1.5 1.5.672 1.5 1.5 1.5zm5.303.5c-.328 4.793-4.312 8.5-9.202 8.5-4.891 0-8.875-3.707-9.202-8.5H19.803zM10.606 5c.328-4.793 4.312-8.5 9.202-8.5 4.891 0 8.875 3.707 9.202 8.5H10.606z" />
+                            </svg></span> <!-- Simplified Smile -->
+                        <span class="tool-icon btn-dummy"><svg viewBox="0 0 24 24">
+                                <path
+                                    d="M19 4h-2V3h-2v1H9V3H7v1H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z" />
+                            </svg></span>
+                        <span class="tool-icon btn-dummy"><svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-5l4.25 2.5L11 16.5z" />
+                            </svg></span>
+                        <button class="post-btn-small btn-dummy">ポストする</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="feed-container">
+                <!-- Posts go here -->
+            </div>
+
+            <div id="loading-indicator">
+                <div class="spinner"></div>
+            </div>
+        </main>
+
+        <!-- Right Column (Sidebar) -->
+        <aside class="sidebar-right">
+            <div class="search-box btn-dummy">
+                <svg viewBox="0 0 24 24">
+                    <path
+                        d="M10.25 3.75c-3.59 0-6.5 2.91-6.5 6.5s2.91 6.5 6.5 6.5c1.795 0 3.419-.726 4.596-1.904 1.178-1.177 1.904-2.801 1.904-4.596 0-3.59-2.91-6.5-6.5-6.5zm-8.5 6.5c0-4.694 3.806-8.5 8.5-8.5s8.5 3.806 8.5 8.5c0 1.986-.682 3.815-1.824 5.262l4.781 4.781-1.414 1.414-4.781-4.781c-1.447 1.142-3.276 1.824-5.262 1.824-4.694 0-8.5-3.806-8.5-8.5z" />
+                </svg>
+                <input type="text" placeholder="検索" readonly>
+            </div>
+
+            <div class="trends-box box-container">
+                <h3>いまどうしてる？</h3>
+                <div class="trend-item btn-dummy">
+                    <div class="meta">日本のトレンド</div>
+                    <div class="word">ネタツイ</div>
+                    <div class="count">2.3万件のポスト</div>
+                </div>
+                <div class="trend-item btn-dummy">
+                    <div class="meta">テクノロジー・トレンド</div>
+                    <div class="word">ブックマーク機能</div>
+                    <div class="count">5,820件のポスト</div>
+                </div>
+                <div class="trend-item btn-dummy">
+                    <div class="meta">トレンド</div>
+                    <div class="word">#無限スクロール</div>
+                    <div class="count">12.5万件のポスト</div>
+                </div>
+                <div class="trend-item btn-dummy">
+                    <div class="meta">政治・トレンド</div>
+                    <div class="word">虚無</div>
+                    <div class="count">9999兆件のポスト</div>
+                </div>
+                <div class="show-more btn-dummy">さらに表示</div>
+            </div>
+
+            <div class="who-to-follow box-container">
+                <h3>おすすめユーザー</h3>
+                <div class="follow-item btn-dummy">
+                    <div class="icon-circle"></div>
+                    <div class="info">
+                        <div class="name">おもろい人</div>
+                        <div class="id">@omoro_hito</div>
+                    </div>
+                    <button class="follow-btn">フォロー</button>
+                </div>
+                <div class="follow-item btn-dummy">
+                    <div class="icon-circle"></div>
+                    <div class="info">
+                        <div class="name">謎のアカウント</div>
+                        <div class="id">@mystery</div>
+                    </div>
+                    <button class="follow-btn">フォロー</button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Mobile Bottom Nav -->
+        <nav class="mobile-nav">
+            <a href="#" class="nav-item active"><span class="icon"><svg viewBox="0 0 24 24">
+                        <path
+                            d="M12 1.696L.622 8.807l1.06 1.696L3 9.679V19.5C3 20.881 4.119 22 5.5 22h13c1.381 0 2.5-1.119 2.5-2.5V9.679l1.318.824 1.06-1.696L12 1.696zM12 16.5c-1.933 0-3.5-1.567-3.5-3.5s1.567-3.5 3.5-3.5 3.5 1.567 3.5 3.5-1.567 3.5-3.5 3.5z" />
+                    </svg></span></a>
+            <a href="#" class="nav-item btn-dummy"><span class="icon"><svg viewBox="0 0 24 24">
+                        <path
+                            d="M10.25 3.75c-3.59 0-6.5 2.91-6.5 6.5s2.91 6.5 6.5 6.5c1.795 0 3.419-.726 4.596-1.904 1.178-1.177 1.904-2.801 1.904-4.596 0-3.59-2.91-6.5-6.5-6.5zm-8.5 6.5c0-4.694 3.806-8.5 8.5-8.5s8.5 3.806 8.5 8.5c0 1.986-.682 3.815-1.824 5.262l4.781 4.781-1.414 1.414-4.781-4.781c-1.447 1.142-3.276 1.824-5.262 1.824-4.694 0-8.5-3.806-8.5-8.5z" />
+                    </svg></span></a>
+            <a href="#" class="nav-item btn-dummy"><span class="icon"><svg viewBox="0 0 24 24">
+                        <path
+                            d="M21.697 16.468c-.02-.016-2.14-1.64-2.103-6.03.02-2.532-.812-4.782-2.347-6.335C15.872 2.71 14.01 1.94 12.005 1.93h-.013c-2.004.01-3.866.78-5.242 2.173-1.534 1.553-2.368 3.802-2.346 6.334.037 4.33-2.02 5.967-2.102 6.03-.26.193-.366.53-.265.838.102.308.39.515.712.515h4.92c.102 2.31 1.997 4.16 4.33 4.16s4.226-1.85 4.327-4.16h4.922c.322 0 .61-.206.71-.514.103-.307-.003-.645-.263-.838zM12 20.478c-1.505 0-2.73-1.177-2.828-2.678h5.656c-.1 1.502-1.323 2.678-2.828 2.678zM4.334 16.002c.849-.99 1.91-2.966 1.883-5.597-.016-1.928.6-3.62 1.75-4.76 1.126-1.115 2.62-1.71 4.032-1.728 1.412.018 2.906.613 4.032 1.728 1.15 1.14 1.766 2.832 1.75 4.76-.027 2.63 1.034 4.607 1.883 5.597H4.334z" />
+                    </svg></span></a>
+            <a href="#" class="nav-item btn-dummy"><span class="icon"><svg viewBox="0 0 24 24">
+                        <path
+                            d="M1.998 5.5c0-1.38 1.119-2.5 2.5-2.5h15c1.381 0 2.5 1.12 2.5 2.5v13c0 1.38-1.119 2.5-2.5 2.5h-15c-1.381 0-2.5-1.12-2.5-2.5v-13zm2.5-.5c-.276 0-.5.22-.5.5v.08l7.56 5.29L19.5 5.58V5.5c0-.28-.224-.5-.5-.5h-15zm15 2.58l-7.56 5.29-7.56-5.29V18.5c0 .28.224.5.5.5h15c.276 0 .5-.22.5-.5V7.58z" />
+                    </svg></span></a>
+            <a href="#" class="nav-item" id="btn-bookmarks-mobile"><span class="icon"><svg viewBox="0 0 24 24">
+                        <path
+                            d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5zM6.5 4c-.276 0-.5.22-.5.5v14.56l6-4.29 6 4.29V4.5c0-.28-.224-.5-.5-.5h-11z" />
+                    </svg></span></a>
+        </nav>
+
+        <!-- Bookmark Modal -->
+        <div id="bookmark-modal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>ブックマーク</h3>
+                    <button id="close-modal"><svg viewBox="0 0 24 24" style="width:24px;height:24px;">
+                            <path
+                                d="M10.59 12L4.54 5.96l1.42-1.42L12 10.59l6.04-6.05 1.42 1.42L13.41 12l6.05 6.04-1.42 1.42L12 13.41l-6.04 6.05-1.42-1.42L10.59 12z" />
+                        </svg></button>
+                </div>
+                <div id="bookmark-list">
+                    <!-- Bookmarked posts will be cloned here -->
+                </div>
+                <div id="bookmark-empty-state" style="padding: 20px; text-align: center; color: var(--text-muted);">
+                    ブックマークはまだありません
+                </div>
+            </div>
+        </div>
+
+        <!-- Float Post Button (Mobile) -->
+        <button class="mobile-post-btn btn-dummy"><svg viewBox="0 0 24 24" style="fill:white; width:24px; height:24px;">
+                <path
+                    d="M23 3c-6.62-.1-10.38 2.421-13.05 6.03C7.29 12.61 6 17.331 6 22h2c0-1.007.07-2.012.19-3H12c4.1 0 7.48-3.082 7.94-7.054C22.79 10.147 23.17 6.359 23 3zm-7 8h-1.5v2H16c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4v1h2v-1c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2z" />
+            </svg></button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
